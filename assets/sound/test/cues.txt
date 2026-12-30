@@ -1,0 +1,72 @@
+# PLACEHOLDER TEST SOUNDS: they prove the sound engine works; they are not content. Made by
+# tools/make_test_sounds.py, played by sandbox_soundtest (tools/sound_test.py), desktop --soundtest --wav, and on the
+# headset with debug.sandbox.soundtest 1 in an APK built with tools/build_android.py --soundtest.
+# The format is described in ../cues.txt.
+
+[mixer]
+voices = 12
+
+# Three variants, a pitch spread, placed.
+[grab]
+files = tick_a.ogg tick_b.ogg tick_c.ogg
+pitch = 1.0
+space = 3d
+
+[click]
+files = click.ogg
+volume = 0.8
+
+# Two variants, one of them 44.1 kHz (converted at load).
+[plop]
+files = blip_a.ogg blip_b.ogg
+space = 3d
+
+# These matter: the music dips under them.
+[chime]
+files = chime.ogg
+duck = 0.6
+
+[bloom]
+files = bloom.ogg
+duck = 0.5
+
+# A level that does not loop: the blip plays once each time pouring starts.
+[pour]
+files = blip_a.ogg
+loop = no
+space = 3d
+
+# drop, thud and night_bell have no file: their procedural sounds stay.
+
+# The panning test source: periodic noise, placed.
+[water]
+files = noise_loop.ogg
+space = 3d
+
+[scrape]
+files = scrape_loop.ogg
+space = 3d
+volume = 0.8
+
+# A 0.5 s sine loop, flat: the seam test.
+[spray]
+files = sine_loop.ogg
+
+# 3 s at 44.1 kHz: streamed (as loops over 10 s are by default) and resampled as it plays.
+[rain]
+files = rain_loop.ogg
+stream = yes
+
+[music]
+fade = 4
+
+# Two stems of plain sine chords. Silent until the garden is in play (base -1, playing +1).
+[stem pad]
+file = music_pad.ogg
+base = -1
+follow = playing 1  day 0.8  night 0.35
+
+[stem bells]
+file = music_bells.ogg
+base = -1
+follow = playing 1  rain 0.7  work 0.5  bloom 1.0

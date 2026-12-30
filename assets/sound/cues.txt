@@ -1,0 +1,78 @@
+# Heavenly Hollow: the sound cue list. Read once when the game starts (core/sound_bank.cpp).
+#
+# Each [block] is an event the game makes a sound for. An event with no files keeps its procedural sound (noise and
+# sine blips, core/audio.cpp), so with no files at all the game sounds exactly as it always has. File paths are
+# relative to this folder (assets/sound/). OGG Vorbis, 48 kHz preferred (other rates are converted).
+#
+#   files    = a.ogg b.ogg     variants: one is picked at random each time, never the same one twice running
+#   volume   = 1.0             linear gain
+#   pitch    = 0.5             random pitch spread, +- semitones (0 = none)
+#   space    = 3d | flat       3d: heard from where it happens, round your head; flat: the same in both ears
+#   loop     = no | yes        levels (scrape .. night) always loop, their loudness following the game
+#   replaces = self            which procedural sounds it silences: self (default), names, or none (layer on top)
+#   duck     = 0.0             how far the music dips while it plays, 0 .. 1 (for the sounds that matter)
+#   stream   = auto | yes | no loops: stream from the file instead of decoding it whole (auto: over 10 s)
+#   rolloff  = 0.6             3d only: gain = 1 / (1 + rolloff x (distance - near) / near)
+#   near     = 0.25            3d only: full loudness within this many metres
+#
+# Events: one-shots grab drop thud click plop chime bloom night_bell meow; levels scrape scrape_wet pour spray water
+# rain night purr. (meow and purr are Kuro's, made procedurally until a recording is listed.) With both scrape and scrape_wet, they cross-fade on how wet the ground is. docs/SOUND.md lists what each is.
+#
+# Music: [music] volume, fade (seconds a stem takes to settle; default 8), then one [stem name] per stem:
+#   file   = music/pad.ogg     every stem the same length: they loop in step
+#   volume = 1.0
+#   base   = 0                 level = base + the sum of (weight x input), clamped to 0..1, then faded
+#   follow = day 0.8 rain 0.4  inputs: always playing day night dawn dusk rain clear overcast work bloom visitor
+#   fade   = 8
+#
+# Playlist (2026-11-20): [track name] blocks play one after another, shuffled, never the same twice running, with
+# `gap` seconds of quiet between them ([music] gap = 5). Any length. They duck under the same sounds stems do.
+#   file   = music/lantern_waltz.ogg
+#   volume = 0.3
+#
+# [mixer] voices = 16          one-shots heard at once; one more steals the quietest
+#
+# The placeholder test list is sound/test/cues.txt (desktop --soundtest, headset debug.sandbox.soundtest 1).
+
+[mixer]
+voices = 16
+
+[grab]
+[drop]
+[thud]
+[click]
+[plop]
+[chime]
+[bloom]
+[night_bell]
+[meow]
+[scrape]
+[scrape_wet]
+[pour]
+[spray]
+[water]
+[rain]
+[night]
+[purr]
+
+[music]
+fade = 8
+gap = 6
+title = lantern_waltz
+
+# Calm, friendly-haunted instrumentals made in Suno (docs/MUSIC.md). About -16 LUFS each.
+[track lantern_waltz]
+file = music/lantern_waltz.ogg
+volume = 0.30
+
+[track moonlit_music_box]
+file = music/moonlit_music_box.ogg
+volume = 0.32
+
+[track parlour_at_dusk]
+file = music/parlour_at_dusk.ogg
+volume = 0.30
+
+[track firefly_garden]
+file = music/firefly_garden.ogg
+volume = 0.30

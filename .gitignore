@@ -1,0 +1,15 @@
+build/
+__pycache__/
+*.pyc
+*.idsig
+*.apk
+.DS_Store
+garden.bin*
+
+# never commit secrets or signing keys
+.env
+.env.*
+local.properties
+*.keystore
+*.jks
+*.p12

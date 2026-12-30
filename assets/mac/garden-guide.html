@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Heavenly Hollow · Garden field guide</title>
+<link rel="icon" href="heavenly-hollow-icon.png">
+<style>
+:root { color-scheme:light; --ink:#193938; --paper:#f8f4e7; --muted:#495e58; --edge:#c2cabb; --pine:#124d47; --gold:#efcf83; }
+* { box-sizing:border-box; }
+body { margin:0; color:var(--ink); background:var(--paper); font:16px/1.53 "Avenir Next","Segoe UI",sans-serif; }
+a { color:var(--pine); text-underline-offset:.18em; }
+:focus-visible { outline:3px solid #a06417; outline-offset:4px; }
+main, .wrap { max-width:980px; margin:auto; padding:0 clamp(20px,5vw,64px); }
+header { color:#fbf7e9; background:radial-gradient(ellipse at 100% 0%,#32595b,#172d36 60%,#18232f); }
+header .wrap { display:flex; align-items:center; justify-content:space-between; gap:25px; min-height:235px; }
+h1,h2,h3,summary { font-family:"Iowan Old Style",Georgia,serif; }
+h1 { margin:.15em 0; font-size:clamp(42px,7vw,74px); line-height:1; font-weight:600; letter-spacing:-.04em; }
+header .logo { width:152px; display:block; }
+header p { margin:12px 0 22px; color:#c7d8d5; }
+header .pottle { width:clamp(115px,20vw,204px); margin:10px 0; }
+nav { border-bottom:1px solid var(--edge); }
+nav .wrap { display:flex; gap:24px; flex-wrap:wrap; padding-top:11px; padding-bottom:11px; }
+nav a { text-decoration:none; font-size:.9rem; font-weight:650; }
+section { padding:30px 0; border-bottom:1px solid var(--edge); }
+h2 { font-size:clamp(28px,4vw,39px); line-height:1.14; margin:0 0 14px; letter-spacing:-.03em; }
+h3 { margin:16px 0 7px; font-size:21px; }
+p { margin:.4em 0 .8em; }
+.map { border:1px solid var(--edge); border-radius:16px; background:#fffdf5; overflow:hidden; margin:15px 0; }
+.path { margin:0; padding:15px 18px; background:#e6ecdf; display:flex; flex-wrap:wrap; align-items:center; gap:9px; list-style:none; }
+.path li { font-weight:650; }
+.path li + li::before { content:"›"; padding-right:9px; color:#52746a; }
+.map details { padding:0 18px; border-top:1px solid var(--edge); }
+.map details[open] { background:#f2f4e8; }
+summary { cursor:pointer; font-weight:600; padding:10px 0; font-size:19px; }
+.map details p { padding:0 0 8px 17px; color:var(--muted); }
+.steps { display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); padding:0; gap:16px; list-style-position:inside; }
+.steps li { padding:13px 14px; border-top:3px solid #9bb7a3; background:#ecefe3; border-radius:0 0 9px 9px; }
+.steps li::marker { color:var(--pine); font-weight:bold; }
+.steps p { font-size:.93rem; color:var(--muted); margin:.4em 0 0; }
+.picker { display:flex; gap:6px; flex-wrap:wrap; margin:0 0 18px; }
+.picker[hidden] { display:none; }
+.picker button { border:1px solid #839d8d; color:var(--ink); background:transparent; border-radius:22px; padding:10px 15px; font:inherit; font-weight:650; cursor:pointer; }
+.picker button[aria-pressed="true"] { color:white; background:var(--pine); border-color:var(--pine); }
+.device { padding:18px 20px; border:1px solid var(--edge); border-radius:14px; background:#fffdf6; }
+.device h3 { margin:0; }
+.device > p { color:var(--muted); }
+table { border-collapse:collapse; width:100%; text-align:left; font-size:.96rem; }
+th { width:31%; } th,td { padding:9px 4px; vertical-align:top; border-top:1px solid #d9ddcf; }
+td { color:#354d46; } kbd { font:600 .86em ui-monospace,monospace; padding:1px 5px; background:#eceee2; border:1px solid #c5d0c3; border-radius:4px; white-space:nowrap; }
+.note { padding:12px 16px; border-left:3px solid #a6813d; background:#f2ecd7; }
+footer { padding:18px 0 30px; color:var(--muted); }
+@media(max-width:540px) { header .wrap { min-height:180px; gap:8px; } header .logo { width:106px; } header .pottle{ width:94px; } nav .wrap { gap:13px; } .device { padding:12px; } }
+@media print { nav,.picker { display:none; } .device[hidden] { display:block; } .device { margin:12px 0; } details > p { display:block!important; } section { break-inside:avoid; } }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div><img class="logo" src="heavenly-hollow-logo.png" alt="Heavenly Hollow"><h1>Garden field guide</h1><p>From finding a visitor to lighting its first lantern.</p></div>
+<img class="pottle" src="heavenly-hollow-icon.png" alt="Pottle looks up at a glowing lantern">
+</div></header>
+<nav aria-label="Guide sections"><div class="wrap"><a href="#map">Interaction map</a><a href="#opening">First visit</a><a href="#controls">Controls</a><a href="#feedback">Playtest cues</a></div></nav>
+<main>
+<section id="map"><h2>Interaction map</h2>
+<div class="map">
+<ol class="path" aria-label="Main route"><li>Launch</li><li>Title</li><li>Enter or continue</li><li>Garden</li></ol>
+<details open><summary>Tend the garden</summary><p>Choose an unlocked tool on the belt → aim the garden ring → use once or hold and sweep. The soil, plants and objective respond. The tool stays selected so a player can tend the next patch.</p></details>
+<details><summary>Meet a Nuvlet</summary><p>Choose Hand → inspect the visitor → read what it wants. Follow the glowing trail, make its habitat and offer its meal. A lantern marks a new resident. Hold to pet once the visitor is ready. Close its profile to continue tending.</p></details>
+<details><summary>Arrange a home</summary><p>Open the Prop Shop with the storefront icon, B on the keyboard, or Y / △ on a controller. Each resident lantern earns 10 Lantern Points. Choose Preview, then click or press A / × on the plot to buy and place one prop. Canceling a preview is free. To move an existing decoration, pick it up with Hand and choose its new spot. Back cancels a new placement or sets down a carried item.</p></details>
+<details><summary>Read, save or switch gardens</summary><p>Garden → Journal pauses play. Field notes keep discoveries, Settings opens the First Lantern lesson, and Save now confirms a successful write. Choose garden is available from the title or journal. Opening an empty slot starts its garden. Replacing an occupied slot asks for confirmation, with the safe choice focused first. Back returns to the previous page.</p></details>
+</div>
+</section>
+<section id="opening"><h2>Your first visit</h2>
+<ol class="steps">
+<li><strong>Look under the stone.</strong><p>Start with Hand. Use it on the stone circled in gold. The Earthworm appears, and the goal shows the XP left to unlock Water.</p></li>
+<li><strong>Make a damp patch.</strong><p>Clear stones, tall weeds or the log. When Water appears, sweep it over the bare soil by the glowing ring. Stop when the goal says the soil is damp enough.</p></li>
+<li><strong>Watch the edge.</strong><p>Give the Earthworm time to come in. When it gets hungry, it will find a patch of bare, rich dirt. You can also bring a scoop to its feeding ring.</p></li>
+<li><strong>Grow something.</strong><p>At level 3, open the red seed pouch and choose Cucumber seeds. Click dirt once to plant. The first sprout emerges on its own. On the wrong surface the seed stays loose. Click it with Hand, then click the bed it needs. Hover over the plant to see whether it needs water. Water the dirt in daylight. Pottle can eat a ripe cucumber straight from the vine. To move a slice yourself, click the ripe vine with Hand to harvest, click the slice to lift it, then click where you want it.</p></li>
+</ol></section>
+<section id="controls"><h2>Choose your controls</h2>
+<div class="picker" aria-label="Input device" hidden>
+<button type="button" data-target="trackpad" aria-controls="trackpad" aria-pressed="true">Trackpad</button>
+<button type="button" data-target="mouse" aria-controls="mouse" aria-pressed="false">Mouse &amp; keyboard</button>
+<button type="button" data-target="pad" aria-controls="pad" aria-pressed="false">Controller</button>
+<button type="button" data-target="touch" aria-controls="touch" aria-pressed="false">Phone &amp; iPad</button>
+</div>
+<article class="device" id="trackpad"><h3>Trackpad</h3><p>Use one finger to garden and two to frame the plot.</p>
+<table><tbody>
+<tr><th scope="row">Aim and act</th><td>Point with one finger. Click to inspect, clear or place. Hold to pet. Click and drag to water or rake a strip.</td></tr>
+<tr><th scope="row">Scoop</th><td>Click Scoop on the belt. Click soil for a small bite. Hold as the ring widens and the angled blade digs deeper. Lift, point to the destination, then click again to drop the dirt there.</td></tr>
+<tr><th scope="row">Water</th><td>Click Water on the belt. Click soil for one squirt. Hold for continuous spray, moving to water a strip. Lift to stop.</td></tr>
+<tr><th scope="row">Hoe and rake</th><td>From level 3, quick-click bare soil with either tool for a seed hole. Pull the wooden handle toward you. The hoe flattens the bed behind the grip. The rake’s seven teeth follow the curve you draw.</td></tr>
+<tr><th scope="row">Seed bag</th><td>Choose Seeds, then click the packet name for a list. Use the arrows or <kbd>[</kbd> and <kbd>]</kbd> to cycle. The red pouch holds every plant variety. Click soil to plant one seed. A prepared hole works too. Shift-click to drop a loose seed for wildlife.</td></tr>
+<tr><th scope="row">Ground bag</th><td>Choose the brown-and-gold Ground bag for sand, dirt, snow, grass or tall grass. Click to sprinkle, or hold and drag to lay a strip. Each bag remembers its selection.</td></tr>
+<tr><th scope="row">Cards and lanterns</th><td>Double-click a Nuvlet card to enlarge it, click See all notes to read its entries, or click × to close. Click a lantern by the stone border to see its owner.</td></tr>
+<tr><th scope="row">Alternate action</th><td><kbd>Shift</kbd> + click to mist or offer food when the pointer says the visitor is ready.</td></tr>
+<tr><th scope="row">Choose a tool</th><td>Click a named tool along the bottom. Press <kbd>0</kbd> to return to Hand.</td></tr>
+<tr><th scope="row">Frame the garden</th><td><kbd>WASD</kbd> pans across the garden. Scroll vertically with two fingers to zoom. Swipe horizontally with two fingers to orbit. <kbd>Option</kbd> + drag or the arrow keys can also change the camera angle. <kbd>F</kbd> restores the starting view.</td></tr>
+<tr><th scope="row">Journal, help and back</th><td>Click Journal or Controls, or press <kbd>J</kbd> or <kbd>H</kbd>. <kbd>Esc</kbd> backs up one step. In a sheet, <kbd>Tab</kbd> changes focus and <kbd>Return</kbd> chooses.</td></tr>
+</tbody></table></article>
+<article class="device" id="mouse"><h3>Mouse &amp; keyboard</h3><p>The cursor chooses the exact spot. Holding the button repeats continuous tool actions.</p>
+<table><tbody>
+<tr><th scope="row">Use or inspect</th><td>Left-click the target. Hold to pet, or drag with a tool to work a patch. Click again with Hand to close a creature profile.</td></tr>
+<tr><th scope="row">Scoop and Water</th><td>Click soil for a small bite. Hold as the ring widens for a larger scoop, then click the destination to drop the dirt. With Water, a click squirts once and a hold keeps spraying.</td></tr>
+<tr><th scope="row">Hoe and rake</th><td>From level 3, quick-click bare soil with either tool for a seed hole. Pull the wooden handle toward you. The hoe flattens the bed behind the grip. The rake’s seven teeth follow the curve you draw.</td></tr>
+<tr><th scope="row">Seed bag</th><td>Choose Seeds, then click the packet name for a list. Use the arrows or <kbd>[</kbd> and <kbd>]</kbd> to cycle. The red pouch holds every plant variety. Click soil to plant one seed. A prepared hole works too. Shift-click to drop a loose seed for wildlife.</td></tr>
+<tr><th scope="row">Ground bag</th><td>Choose the brown-and-gold Ground bag for sand, dirt, snow, grass or tall grass. Click to sprinkle, or hold and drag to lay a strip. Each bag remembers its selection.</td></tr>
+<tr><th scope="row">Cards and lanterns</th><td>Double-click a Nuvlet card to enlarge it, click See all notes to read its entries, or click × to close. Click a lantern by the stone border to see its owner.</td></tr>
+<tr><th scope="row">Alternate action</th><td><kbd>Shift</kbd> + left-click for a second tool action or an eligible food offering.</td></tr>
+<tr><th scope="row">Tool belt</th><td><kbd>0</kbd> Hand, <kbd>1</kbd> Scoop, <kbd>2</kbd> Water, <kbd>3</kbd> Bucket, <kbd>4</kbd> Rake, <kbd>5</kbd> Seeds, <kbd>6</kbd> Hoe, <kbd>7</kbd> Shears, <kbd>8</kbd> Ground. Only unlocked tools can be selected.</td></tr>
+<tr><th scope="row">Look around</th><td><kbd>WASD</kbd> pans across the garden. Right-drag or use the arrow keys to orbit. Use the wheel to zoom. <kbd>F</kbd> or <kbd>Home</kbd> resets the view.</td></tr>
+<tr><th scope="row">Menus and quit</th><td><kbd>J</kbd> opens Journal. <kbd>H</kbd> opens Controls. <kbd>Esc</kbd> backs out or returns to Hand. <kbd>⌘ Q</kbd> saves on exit. Use Save now for visible confirmation.</td></tr>
+</tbody></table></article>
+<article class="device" id="pad"><h3>Controller on Mac</h3><p>Pair a mapped controller with the Mac. The left stick steers a ring across the soil and along the stone border. A small tilt gives finer control around a visitor. Button pairs below show Xbox and PlayStation labels.</p>
+<table><tbody>
+<tr><th scope="row">Aim and act</th><td>Left stick aims. <kbd>A / ×</kbd> uses the tool, inspects or places. Hold and steer to work a patch. Hold over an eligible visitor to pet. Aim at the open card and press A / × to enlarge it. Aim at a border lantern and press A / × to identify its owner.</td></tr>
+<tr><th scope="row">Alternate action</th><td><kbd>X / □</kbd> pours, mists or offers food. It is a separate button you can press with one thumb.</td></tr>
+<tr><th scope="row">Choose a tool</th><td><kbd>LB / L1</kbd> and <kbd>RB / R1</kbd> cycle through unlocked tools. <kbd>B / ○</kbd> backs out or returns to Hand.</td></tr>
+<tr><th scope="row">Seed bag</th><td>Equip Seeds with the bumpers. D-pad left or right chooses a packet. Tap <kbd>A / ×</kbd> on soil to plant one seed. Use <kbd>X / □</kbd> for a loose seed. Equip Ground for sand, dirt, snow, grass or tall grass. Hold and steer to spread the selected material.</td></tr>
+<tr><th scope="row">Shape the ground</th><td>With Hoe or Rake, tap <kbd>A / ×</kbd> for a seed hole. Pull the handle with the left stick to flatten a bed or comb curved lines. With Scoop, hold as the ring widens, then lift and tap to deposit.</td></tr>
+<tr><th scope="row">Camera</th><td>Right stick orbits. <kbd>LT / L2</kbd> zooms out and <kbd>RT / R2</kbd> zooms in. Click the right stick to reset the view.</td></tr>
+<tr><th scope="row">Title and journal</th><td><kbd>Menu / Options</kbd> opens Journal. <kbd>View / Share</kbd> opens Controls. D-pad moves focus in reading order. <kbd>A / ×</kbd> chooses, <kbd>B / ○</kbd> returns. Right stick scrolls long notes and lists.</td></tr>
+<tr><th scope="row">Switch devices</th><td>Move the mouse or touch the trackpad to take back the cursor. If the controller disconnects mid-action, release the button before resuming.</td></tr>
+</tbody></table></article>
+<article class="device" id="touch"><h3>Touch design for phone &amp; iPad</h3><p class="note"><strong>Planned.</strong> The current game runs on Mac. These interactions define the first touch prototype.</p>
+<table><tbody>
+<tr><th scope="row">Select and inspect</th><td>Tap a visitor for its profile. Put available actions such as Feed and Pet on the card, within thumb reach. Tapping an empty patch previews the selected tool there.</td></tr>
+<tr><th scope="row">Garden</th><td>Tap for one scoop or seed, or hold and sweep to water. Surface Pour and Mist as explicit tool-belt choices. A player can do the full opening without having to discover a hidden gesture.</td></tr>
+<tr><th scope="row">Frame the plot</th><td>Pinch to zoom. Two-finger drag orbits. A second finger ends the tool gesture before moving the camera. Provide a visible Recenter action.</td></tr>
+<tr><th scope="row">Place a home</th><td>Pick it in the Prop Shop, drag the preview using a handle above the finger, then choose Place or Cancel. The finger never hides the spot being confirmed.</td></tr>
+<tr><th scope="row">Fit the screen</th><td>Phone uses a bottom sheet for profiles and supplies. iPad keeps the plot visible alongside a side panel. Keep buttons at least 44 points tall, provide text labels, and respect safe areas.</td></tr>
+<tr><th scope="row">Resume</th><td>Pause when the app backgrounds, save the active garden, and reopen at the same plot. Verify one-handed use, touch cancellation and save restoration on devices before release.</td></tr>
+</tbody></table></article>
+</section>
+<section id="feedback"><h2>What to watch in a playtest</h2>
+<h3>Can the player predict the next action?</h3><p>Before clearing the stone, ask what they expect Hand to do. Watch whether they follow the goal to the watering patch and stop watering when the invitation succeeds.</p>
+<h3>Can they change their mind?</h3><p>Have them preview an umbrella, back out, open a creature profile, then return to tending. A camera gesture, menu confirmation or held button carried out of a menu should never dig the soil.</p>
+<h3>Does the player notice the visitor?</h3><p>Give the player time to look up from the belt. The watering ring, damp soil, Earthworm approach and resident lantern are the feedback sequence. Text and shape should carry each beat with the sound muted.</p>
+</section></main>
+<footer class="wrap"><a href="#map">Back to the interaction map</a></footer>
+<script>
+const picker = document.querySelector('.picker');
+const buttons = [...picker.querySelectorAll('button')];
+function choose(id) {
+  for (const button of buttons) {
+    const selected = button.dataset.target === id;
+    button.setAttribute('aria-pressed', String(selected));
+    document.getElementById(button.dataset.target).hidden = !selected;
+  }
+}
+picker.hidden = false;
+for (const button of buttons) button.addEventListener('click', () => choose(button.dataset.target));
+choose('trackpad');
+</script>
+</body></html>

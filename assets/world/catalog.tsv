@@ -1,0 +1,193 @@
+file	kit	kind	style	tall_cm	wide_cm	what
+plain_house	plain_house	house	plain	12	0	a round-doored hut of stacked river stones with a mossy slate roof
+plain_landmark	plain_landmark	landmark	plain	14	0	a small open-fronted potting shed of worn planks with a slate roof and a shelf of empty pots
+plain_fence	plain_fence	fence	plain	5	0	a split-rail fence piece: two stout posts and two rough rails
+plain_gate	plain_gate	gate	plain	8	0	a simple plank gate between two posts with a rope latch
+plain_tile_a	plain_tiles	tiles	plain	1.23	6.5	three rough flagstones of river slate lying side by side
+plain_tile_b	plain_tiles	tiles	plain	1.06	6.5	three rough flagstones of river slate lying side by side
+plain_tile_c	plain_tiles	tiles	plain	1.12	6.5	three rough flagstones of river slate lying side by side
+plain_pot	plain_pot	pot	plain	6	0	a plain round clay flowerpot in slate grey holding a small fern
+plain_light	plain_light	light	plain	9	0	a simple brass storm lantern hanging from a short wooden post
+plain_seat	plain_seat	seat	plain	4.14	8	a bench made of half a log resting on two stones
+plain_water	plain_water	water	plain	6	0	an old wooden rain barrel with iron hoops, brim-full of water
+plain_bridge	plain_bridge	bridge	plain	4.34	11	a flat footbridge of three planks on two log supports
+plain_arch	plain_arch	arch	plain	11	0	an arch of two bent willow branches lashed together, with a climbing vine
+plain_ornament	plain_ornament	ornament	plain	8	0	a wooden signpost with two blank arrow boards
+cute_house	cute_house	house	cute	12	0	a toadstool cottage with a spotted cap roof, a round door and a heart-shaped window
+cute_landmark	cute_landmark	landmark	cute	14	0	a big teapot house with a spout for a chimney, a round door in its belly and a lid roof
+cute_fence	cute_fence	fence	cute	5	0	a low picket fence piece in mint with scalloped tops and heart cut-outs
+cute_gate	cute_gate	gate	cute	8	0	a little round-topped garden gate in pink with a flower-shaped latch and a bow
+cute_tile_a	cute_tiles	tiles	cute	2.05	6.5	three paving tiles shaped like a flower, a heart and a star, in pastel colours
+cute_tile_b	cute_tiles	tiles	cute	2.38	6.5	three paving tiles shaped like a flower, a heart and a star, in pastel colours
+cute_tile_c	cute_tiles	tiles	cute	1.72	6.5	three paving tiles shaped like a flower, a heart and a star, in pastel colours
+cute_pot	cute_pot	pot	cute	6	0	a polka-dot teacup used as a planter, holding a tuft of daisies
+cute_light	cute_light	light	cute	9	0	a toadstool lamp with a softly glowing spotted cap
+cute_seat	cute_seat	seat	cute	6.46	8	a tiny garden swing seat with a heart-shaped back, hanging in its own little frame
+cute_water	cute_water	water	cute	6	0	a fountain made of a tipped watering can pouring into a round wooden tub
+cute_bridge	cute_bridge	bridge	cute	6.3	12	a small arched footbridge banded in pastel rainbow colours
+cute_arch	cute_arch	arch	cute	11	0	a heart-shaped trellis arch covered in tiny pink roses
+cute_ornament	cute_ornament	ornament	cute	8	0	a pinwheel on a striped stick, stuck in a little mound of soil
+spooky_house	spooky_house	house	spooky	12	0	a crooked little house with a tall bent pointed roof, a round glowing window and a leaning chimney
+spooky_landmark	spooky_landmark	landmark	spooky	14	0	a leaning bell tower with a pointed cap, bat-wing shaped shutters and a blank moon-shaped clock face
+spooky_fence	spooky_fence	fence	spooky	5	0	a wrought-iron fence piece with curled spear tips and a tiny cobweb in one corner
+spooky_gate	spooky_gate	gate	spooky	8	0	a tall iron gate topped with a crescent moon and curling scrollwork, standing slightly ajar
+spooky_tile_a	spooky_tiles	tiles	spooky	2.55	6.5	three cracked dark slate path tiles, carved with a spiral, a crescent moon and a paw print
+spooky_tile_b	spooky_tiles	tiles	spooky	2.66	6.5	three cracked dark slate path tiles, carved with a spiral, a crescent moon and a paw print
+spooky_tile_c	spooky_tiles	tiles	spooky	2.13	6.5	three cracked dark slate path tiles, carved with a spiral, a crescent moon and a paw print
+spooky_pot	spooky_pot	pot	spooky	6	0	a carved pumpkin with a friendly simple face used as a planter, a curly dark violet vine growing from its top
+spooky_light	spooky_light	light	spooky	9	0	a crooked iron lamp post with a candle lantern glowing warm
+spooky_seat	spooky_seat	seat	spooky	6.51	8	a bench of dark twisted wood with curled iron arms and a patched cushion
+spooky_water	spooky_water	water	spooky	6	0	a little covered well with a crooked pointed roof, a bucket on a rope and a faint pale green glow inside
+spooky_bridge	spooky_bridge	bridge	spooky	5.87	12	a humpback footbridge of dark stone with a crescent-moon opening under its arch
+spooky_arch	spooky_arch	arch	spooky	11	0	an arch of two bare twisting thorny branches that meet at the top, with a small lantern hanging from it
+spooky_ornament	spooky_ornament	ornament	spooky	8	0	a friendly scarecrow post with a pumpkin head, a floppy hat and a patched coat
+eastern_house	eastern_house	house	eastern	12	0	a tiny tea-house pavilion with a curved tiled roof with upturned eaves, a round moon window and a sliding paper door
+eastern_landmark	eastern_landmark	landmark	eastern	18	0	a small three-tier pagoda with brass tips on its eaves
+eastern_fence	eastern_fence	fence	eastern	5	0	a bamboo fence piece lashed with dark cord
+eastern_gate	eastern_gate	gate	eastern	11	0	a round moon gate in a short pale plaster wall capped with roof tiles
+eastern_tile_a	eastern_tiles	tiles	eastern	1.97	6.5	three path pieces: a round stepping stone, a square tile carved with a wave pattern and an old millstone
+eastern_tile_b	eastern_tiles	tiles	eastern	1.31	6.5	three path pieces: a round stepping stone, a square tile carved with a wave pattern and an old millstone
+eastern_tile_c	eastern_tiles	tiles	eastern	1.78	6.5	three path pieces: a round stepping stone, a square tile carved with a wave pattern and an old millstone
+eastern_pot	eastern_pot	pot	eastern	6	0	a shallow bonsai tray holding a miniature windswept pine
+eastern_light	eastern_light	light	eastern	7	0	a stone garden lantern with a mossy cap and a warm glow in its window
+eastern_seat	eastern_seat	seat	eastern	4.82	8	a low wooden tea bench with a round straw cushion and a tiny tea set on it
+eastern_water	eastern_water	water	eastern	6	0	a bamboo water spout tipping into a mossy stone basin
+eastern_bridge	eastern_bridge	bridge	eastern	5.67	13	a gently arched wooden footbridge with muted vermilion railings and brass caps
+eastern_arch	eastern_arch	arch	eastern	11	0	a simple wooden garden gateway with a curved top beam, a paper lantern hanging under it
+eastern_ornament	eastern_ornament	ornament	eastern	5	0	a stack of five balanced river stones beside a small raked circle of pale gravel
+western_house	western_house	house	western	12	0	a thatched cottage with a round door, dark timber frames and a crooked brick chimney
+western_landmark	western_landmark	landmark	western	14	0	a little windmill with four patched cloth sails and a stone base
+western_fence	western_fence	fence	western	5	0	a white picket fence piece
+western_gate	western_gate	gate	western	8	0	a five-bar wooden farm gate with a diagonal brace
+western_tile_a	western_tiles	tiles	western	1.1	6.5	three path pieces: a patch of rounded cobblestones, a square of red bricks laid in herringbone and a short piece of boardwalk
+western_tile_b	western_tiles	tiles	western	1.15	6.5	three path pieces: a patch of rounded cobblestones, a square of red bricks laid in herringbone and a short piece of boardwalk
+western_tile_c	western_tiles	tiles	western	1.27	6.5	three path pieces: a patch of rounded cobblestones, a square of red bricks laid in herringbone and a short piece of boardwalk
+western_pot	western_pot	pot	western	6	0	a half-barrel planter overflowing with red geraniums
+western_light	western_light	light	western	9	0	a black iron street lamp with a glass lantern head glowing warm
+western_seat	western_seat	seat	western	5.95	8	a wooden garden bench with slatted back, painted barn green
+western_water	western_water	water	western	6	0	a round stone wishing well with a shingled roof, a crank and a bucket
+western_bridge	western_bridge	bridge	western	5.32	12	a small arched cobblestone footbridge with low walls
+western_arch	western_arch	arch	western	11	0	a wooden rose arbour with climbing pale roses
+western_ornament	western_ornament	ornament	western	8	0	a wooden wheelbarrow loaded with hay
+luxury_house	luxury_house	house	luxury	12	0	a tiny round marble pavilion with a brass dome and a round door with a brass knocker
+luxury_landmark	luxury_landmark	landmark	luxury	14	0	a domed glass conservatory with brass frames and a few potted palms inside
+luxury_fence	luxury_fence	fence	luxury	5	0	a low marble balustrade piece with urn-shaped balusters
+luxury_gate	luxury_gate	gate	luxury	8	0	a pair of gilded scrollwork gates between two marble pillars topped with orbs
+luxury_tile_a	luxury_tiles	tiles	luxury	1.81	6.5	three paving tiles: a black-and-white marble checker, a mosaic sunburst medallion in teal and gold, and a marble tile inlaid with a brass star
+luxury_tile_b	luxury_tiles	tiles	luxury	1.89	6.5	three paving tiles: a black-and-white marble checker, a mosaic sunburst medallion in teal and gold, and a marble tile inlaid with a brass star
+luxury_tile_c	luxury_tiles	tiles	luxury	2.72	6.5	three paving tiles: a black-and-white marble checker, a mosaic sunburst medallion in teal and gold, and a marble tile inlaid with a brass star
+luxury_pot	luxury_pot	pot	luxury	6	0	a tall marble urn on a pedestal holding a clipped topiary ball
+luxury_light	luxury_light	light	luxury	9	0	a three-arm brass lamp post with frosted glass globes glowing softly
+luxury_seat	luxury_seat	seat	luxury	4.72	8	a curved marble garden bench with scrolled ends and a dusky violet velvet cushion
+luxury_water	luxury_water	water	luxury	6	0	a three-tier marble fountain with brass spouts and water spilling from tier to tier
+luxury_bridge	luxury_bridge	bridge	luxury	6.01	12	a marble footbridge with brass railings and orb finials
+luxury_arch	luxury_arch	arch	luxury	11	0	a domed brass pergola arch hung with crystal drops and white roses
+luxury_ornament	luxury_ornament	ornament	luxury	8	0	a brass armillary sundial on a marble pedestal
+veg_pumpkin	veg_set1	vegetable	shared	6.36	7	a fat orange pumpkin on a short curling vine with two big leaves
+veg_turnip	veg_set1	vegetable	shared	5	0	a white turnip-like radish with leafy tops, pushed half out of the soil
+veg_carrots	veg_set1	vegetable	shared	5	0	a row of three carrots, leafy tops showing, one pulled halfway out
+veg_cabbage	veg_set1	vegetable	shared	5.07	6	a round cabbage with big ruffled outer leaves
+veg_tomato	veg_set2	vegetable	shared	8	0	a tomato plant tied to a short stake, with three red tomatoes
+veg_corn	veg_set2	vegetable	shared	10	0	a short corn stalk with two fat ears of corn
+veg_aubergine	veg_set2	vegetable	shared	7	0	an aubergine bush with two glossy violet fruits
+veg_peas	veg_set2	vegetable	shared	8	0	a pea vine climbing a little twig frame, with plump pods
+veg_potato	veg_set3	vegetable	shared	5	0	a potato plant with one potato showing at the soil
+veg_leeks	veg_set3	vegetable	shared	7	0	a row of three leeks standing upright
+veg_chilli	veg_set3	vegetable	shared	6	0	a small chilli bush with red and green peppers
+veg_cucumber	veg_set3	vegetable	shared	7	0	a cucumber vine on a tiny frame with two knobbly cucumbers
+fruit_strawberry	fruit_set1	fruit	shared	5	0	a strawberry plant with three red strawberries and white flowers
+fruit_blueberry	fruit_set1	fruit	shared	7	0	a round blueberry bush heavy with dusky blue berries
+fruit_grapes	fruit_set1	fruit	shared	10	0	a grapevine on a short post with two bunches of violet grapes
+fruit_watermelon	fruit_set1	fruit	shared	6.44	7	a striped watermelon on a short vine
+fruit_peach	fruit_set2	fruit	shared	14	0	a small peach tree with pink-blushed peaches
+fruit_persimmon	fruit_set2	fruit	shared	15	0	a persimmon tree with bare dark branches and bright orange fruit
+fruit_pear	fruit_set2	fruit	shared	14	0	a small pear tree with green-gold pears
+fruit_cherry	fruit_set2	fruit	shared	14	0	a cherry tree with pairs of red cherries
+fruit_citrus	fruit_set3	fruit	shared	12	0	a small citrus tree with knobbly yellow fruit
+fruit_fig	fruit_set3	fruit	shared	13	0	a fig tree with big lobed leaves and plump violet figs
+fruit_pomegranate	fruit_set3	fruit	shared	13	0	a pomegranate tree with red fruit, one split to show its seeds
+fruit_plum	fruit_set3	fruit	shared	14	0	a plum tree with dusky violet plums
+flower_tulips	flower_set1	flower	shared	6	0	a clump of three tulips in rose, cream and violet
+flower_daisies	flower_set1	flower	shared	4.5	0	a tuft of white daisies
+flower_lavender	flower_set1	flower	shared	6	0	a bush of lavender spikes
+flower_roses	flower_set1	flower	shared	7	0	a rose bush with plump pale roses
+flower_peony	flower_set2	flower	shared	7	0	a peony with two huge ruffled blooms
+flower_chrysanthemum	flower_set2	flower	shared	7	0	a chrysanthemum with shaggy golden heads
+flower_bluebells	flower_set2	flower	shared	5	0	a nodding clump of bluebells
+flower_poppies	flower_set2	flower	shared	6.5	0	three papery red poppies
+flower_spiderlily	flower_set3	flower	shared	7	0	a red spider lily with long curling stamens massed into a soft crown
+flower_foxglove	flower_set3	flower	shared	11	0	a tall foxglove spire with spotted bells
+flower_sunflower	flower_set3	flower	shared	12	0	a tall sunflower with a broad face
+flower_irises	flower_set3	flower	shared	8	0	three violet irises with sword leaves
+tree_pine	tree_set1	tree	shared	16	0	a windswept pine with flat cloud-like pads of needles
+tree_cherry	tree_set1	tree	shared	18	0	a cherry tree in full pink blossom
+tree_willow	tree_set1	tree	shared	20	0	a weeping willow with heavy drooping curtains of leaves
+tree_maple	tree_set1	tree	shared	18	0	a maple in autumn red
+tree_birch	tree_set2	tree	shared	20	0	a slender birch with white bark and small golden leaves
+tree_lantern	tree_set2	tree	shared	17	0	a crooked bare tree with a round hollow in its trunk and a lantern hanging from one branch
+tree_cypress	tree_set2	tree	shared	20	0	a tall narrow cypress like a dark green flame
+tree_topiary	tree_set2	tree	shared	12	0	a topiary bush clipped into a three-tier spiral, in a square planter
+tree_ginkgo	tree_set3	tree	shared	18	0	a ginkgo with fan-shaped yellow leaves
+tree_holly	tree_set3	tree	shared	10	0	a round holly bush with red berries
+tree_palm	tree_set3	tree	shared	14	0	a short stout palm with a crown of thick fronds
+tree_plum	tree_set3	tree	shared	15	0	a gnarled plum tree with white blossom on dark bare branches
+home_burrow	home_set1	home	shared	7	0	a burrow: a round wooden door set in a grassy mound
+home_beehive	home_set1	home	shared	7	0	a domed straw beehive on a small stone slab
+home_batbox	home_set1	home	shared	12	0	a flat wooden bat box with a slot at the bottom, on a tall post
+home_kennel	home_set1	home	shared	8	0	a small wooden kennel with a shingled roof and a bone-shaped peg by the door
+home_stable	home_set2	home	shared	13	0	a little stable stall with a half door and a hay rack
+home_lodge	home_set2	home	shared	7.19	12	a domed lodge of piled sticks and mud with an opening at the water line
+home_dovecote	home_set2	home	shared	14	0	a round dovecote on a post with four arched openings and a conical roof
+home_insecthotel	home_set2	home	shared	9	0	an insect hotel: a wooden frame packed with hollow canes, pine cones and bark
+home_shell	home_set3	home	shared	8	0	a giant spiral snail shell laid on its side with a little round door fitted in its opening
+home_igloo	home_set3	home	shared	7	0	a small igloo of snow blocks with a short tunnel entrance
+home_treehouse	home_set3	home	shared	14	0	a tree house platform with a tiny cabin built round a stump, with a short ladder
+home_pot	home_set3	home	shared	6	0	an upturned clay flowerpot with a doorway chipped out of its rim, half buried, with moss on top
+wild_boulder	wild_set1	wild	shared	4.43	8	a rounded mossy boulder
+wild_stump	wild_set1	wild	shared	5	0	a tree stump with a ring of little mushrooms at its foot
+wild_driftwood	wild_set1	wild	shared	4.27	10	a bleached driftwood log
+wild_rockpool	wild_set1	wild	shared	3.06	10	a rock pool: a ring of dark stones holding clear water with a few pebbles
+wild_waterfall	wild_set2	wild	shared	9	0	a small waterfall of stacked stones with water spilling from a lip
+wild_lilypads	wild_set2	wild	shared	3.41	8	a cluster of four lily pads with one white bloom, the pads overlapping each other so they are one piece
+wild_reeds	wild_set2	wild	shared	9	0	a clump of reeds with three brown cattails
+wild_fairyring	wild_set2	wild	shared	1.95	8	a fairy ring of nine small pale mushrooms growing from one ring of moss
+wild_anthill	wild_set3	wild	shared	3.5	0	an ant hill: a neat cone of soil crumbs with a hole at the top
+wild_cairn	wild_set3	wild	shared	4	0	a little cairn of smooth pebbles
+wild_brancharch	wild_set3	wild	shared	5.23	10	a fallen branch forming a low arch, with bracket fungus
+wild_shells	wild_set3	wild	shared	3.24	6	a cluster of pale shells and one starfish on a patch of sand
+food_cucumber	food_set1	food	shared	1.66	2.5	a cucumber slice on a leaf
+food_berries	food_set1	food	shared	2.59	3	a small wooden bowl of berries
+food_apple	food_set1	food	shared	2.2	0	a red apple with a leaf
+food_honey	food_set1	food	shared	3	0	a little clay honey pot with a wooden dipper
+food_seedcake	food_set2	food	shared	1.49	3	a round seed cake pressed with sunflower seeds
+food_riceball	food_set2	food	shared	2.5	0	a rice ball on a bamboo leaf
+food_milk	food_set2	food	shared	1.33	3.5	a saucer of milk
+food_carrots	food_set2	food	shared	1.13	3.5	a bundle of three small carrots tied with twine
+toy_yarn	food_set3	toy	shared	1.91	2.5	a ball of violet yarn
+toy_kite	food_set3	toy	shared	3.69	4	a small paper kite with a bow tail, lying flat
+toy_top	food_set3	toy	shared	2.5	0	a wooden spinning top
+toy_boat	food_set3	toy	shared	4	0	a tiny toy sailing boat with a cloth sail
+sprout_oak	seed_set1	sprout	shared	3.5	0	an oak seedling with two lobed leaves
+sprout_sunflower	seed_set1	sprout	shared	3.5	0	a sprout with two round seed leaves
+sprout_pumpkin	seed_set1	sprout	shared	3.5	0	a sprout with two leaves and a curling tendril
+sprout_bean	seed_set1	sprout	shared	3.5	0	a bean sprout arching out of its split bean
+seed_oak	seed_set1	seed	shared	1.24	1.6	an acorn
+seed_sunflower	seed_set1	seed	shared	1.07	1.6	a striped sunflower seed
+seed_pumpkin	seed_set1	seed	shared	0.9	1.6	a pale flat pumpkin seed
+seed_bean	seed_set1	seed	shared	0.99	1.6	a speckled bean
+sprout_peach	seed_set2	sprout	shared	3.5	0	a slender shoot with three narrow leaves
+sprout_rice	seed_set2	sprout	shared	3.5	0	three thin green rice shoots
+sprout_lotus	seed_set2	sprout	shared	3.5	0	a tiny rolled lotus leaf on a stalk
+sprout_bamboo	seed_set2	sprout	shared	4	0	a fat pointed bamboo shoot wrapped in dark sheaths, just breaking the soil
+seed_peach	seed_set2	seed	shared	1.23	1.6	a wrinkled peach stone
+seed_rice	seed_set2	seed	shared	0.79	1.6	three pale rice grains pressed together into one little clump
+seed_lotus	seed_set2	seed	shared	1.28	1.6	a round dark lotus seed
+seed_bamboo	seed_set2	seed	shared	0.8	1.6	a sliced-open piece of bamboo shoot showing its pale rings
+sprout_tulip	seed_set3	sprout	shared	3	0	a tulip bulb with a green tip pushing up
+sprout_pine	seed_set3	sprout	shared	3.5	0	a pine seedling like a tiny green star
+sprout_maple	seed_set3	sprout	shared	3.5	0	a maple seedling with two pointed leaves
+sprout_dandelion	seed_set3	sprout	shared	3.5	0	a small rosette of toothed leaves
+seed_tulip	seed_set3	seed	shared	2.07	1.6	a tulip bulb with papery skin
+seed_pine	seed_set3	seed	shared	1.49	1.6	a small pine cone
+seed_maple	seed_set3	seed	shared	1.22	1.6	a winged maple seed
+seed_dandelion	seed_set3	seed	shared	2.02	1.6	a dandelion seed with its fluffy parachute (a soft solid puff)
